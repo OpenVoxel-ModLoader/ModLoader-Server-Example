@@ -7,7 +7,7 @@
 A small mini-game plugin for OpenVoxel **0.0.8-Debug** that shows the
 [ModLoader-Server](https://github.com/OpenVoxel-ModLoader/ModLoader-Server) plugin API
 (`com.happyuky7.openvoxelmoding.server.api`, ModLoader 1.2.0) on top of the official one
-(`net.openvoxel.server.plugin.*`). Works with vanilla clients; ModLoader clients also get titles,
+(`net.openvoxel.server.api.*`). Works with vanilla clients; ModLoader clients also get titles,
 action bar, sidebar and Tab completion.
 
 | Command | Effect |

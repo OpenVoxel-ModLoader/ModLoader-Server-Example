@@ -9,12 +9,12 @@ import com.happyuky7.openvoxelmoding.server.api.PlayerMeleeEvent;
 import com.happyuky7.openvoxelmoding.server.api.Task;
 import com.happyuky7.openvoxelmoding.server.api.Tasks;
 import net.openvoxel.engine.item.Material;
-import net.openvoxel.server.plugin.*;
-import net.openvoxel.server.plugin.event.EventHandler;
-import net.openvoxel.server.plugin.event.Listener;
-import net.openvoxel.server.plugin.event.player.PlayerDeathEvent;
-import net.openvoxel.server.plugin.event.player.PlayerJoinEvent;
-import net.openvoxel.server.plugin.event.player.PlayerQuitEvent;
+import net.openvoxel.server.api.*;
+import net.openvoxel.server.api.event.EventHandler;
+import net.openvoxel.server.api.event.Listener;
+import net.openvoxel.server.api.event.player.PlayerDeathEvent;
+import net.openvoxel.server.api.event.player.PlayerJoinEvent;
+import net.openvoxel.server.api.event.player.PlayerQuitEvent;
 
 import java.util.*;
 
