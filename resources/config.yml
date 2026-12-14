@@ -1,0 +1,5 @@
+# Hunger Games settings (plugins/HungerGames/config.yml)
+radius: 30              # distance from the starter where tributes are spread
+countdown-seconds: 10
+grace-seconds: 30       # no PvP during this time (PlayerMeleeEvent is cancelled)
+rations: 3              # "tribute_ration" food items given to each tribute
