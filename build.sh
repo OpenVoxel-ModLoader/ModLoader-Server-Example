@@ -5,12 +5,12 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 GAME="${OPENVOXEL_GAME_JAR:-}"
-for c in ../ModLoader-Server/server/openvoxel.jar ../ModLoader-Server/server/openvoxel-0.0.8-Debug.jar ../../../Game/versions/0.0.8-Debug/openvoxel-0.0.8-Debug.jar; do
+for c in ../ModLoader-Server/server/openvoxel.jar ../ModLoader-Server/server/openvoxel-0.0.9-Debug.jar ../../../Game/versions/0.0.9-Debug/openvoxel-0.0.9-Debug.jar; do
   [ -z "$GAME" ] && [ -f "$c" ] && GAME="$c"
 done
-[ -n "$GAME" ] || { echo "Game jar not found; set OPENVOXEL_GAME_JAR (openvoxel-0.0.8-Debug.jar)." >&2; exit 1; }
+[ -n "$GAME" ] || { echo "Game jar not found; set OPENVOXEL_GAME_JAR (openvoxel-0.0.9-Debug.jar)." >&2; exit 1; }
 ML="${MODLOADER_SERVER_JAR:-}"
-if [ -z "$ML" ]; then ML="$(ls -t ../ModLoader-Server/dist/ModLoader-v*-vgame-0.0.8-Debug-server.jar 2>/dev/null | grep -v javadoc | head -n 1 || true)"; fi
+if [ -z "$ML" ]; then ML="$(ls -t ../ModLoader-Server/dist/ModLoader-v*-vgame-0.0.9-Debug-server.jar 2>/dev/null | grep -v javadoc | head -n 1 || true)"; fi
 [ -n "$ML" ] && [ -f "$ML" ] || { echo "ModLoader server jar not found; build ModLoader-Server or set MODLOADER_SERVER_JAR." >&2; exit 1; }
 SEP=":"; case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) SEP=";";; esac   # Git Bash on Windows runs a Windows javac
 rm -rf build && mkdir -p build dist

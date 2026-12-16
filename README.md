@@ -4,7 +4,7 @@
 
 ## English
 
-A small mini-game plugin for OpenVoxel **0.0.8-Debug** that shows the
+A small mini-game plugin for OpenVoxel **0.0.9-Debug** that shows the
 [ModLoader-Server](https://github.com/OpenVoxel-ModLoader/ModLoader-Server) plugin API
 (`com.happyuky7.openvoxelmoding.server.api`, ModLoader 1.2.0) on top of the official one
 (`net.openvoxel.server.api.*`). Works with vanilla clients; ModLoader clients also get titles,
@@ -47,11 +47,11 @@ build.bat   /   ./build.sh      # -> dist/HungerGames.jar
 
 Requires JDK 11+, the game jar (`OPENVOXEL_GAME_JAR`, or `../ModLoader-Server/server/openvoxel.jar`,
 or the launcher folder) and the ModLoader server jar (`MODLOADER_SERVER_JAR`, or the newest
-`../ModLoader-Server/dist/ModLoader-v*-vgame-0.0.8-Debug-server.jar`).
+`../ModLoader-Server/dist/ModLoader-v*-vgame-0.0.9-Debug-server.jar`).
 
 ## Español
 
-Mini-juego de ejemplo para OpenVoxel **0.0.8-Debug** que muestra la API de plugins de
+Mini-juego de ejemplo para OpenVoxel **0.0.9-Debug** que muestra la API de plugins de
 [ModLoader-Server](https://github.com/OpenVoxel-ModLoader/ModLoader-Server) sobre la oficial.
 Funciona con clientes sin ModLoader; los clientes ModLoader además ven títulos, action bar,
 sidebar y autocompletado con Tab.

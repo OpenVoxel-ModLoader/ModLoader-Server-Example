@@ -6,11 +6,11 @@ setlocal
 cd /d "%~dp0"
 set "GAME=%OPENVOXEL_GAME_JAR%"
 if "%GAME%"=="" if exist "..\ModLoader-Server\server\openvoxel.jar" set "GAME=..\ModLoader-Server\server\openvoxel.jar"
-if "%GAME%"=="" if exist "..\ModLoader-Server\server\openvoxel-0.0.8-Debug.jar" set "GAME=..\ModLoader-Server\server\openvoxel-0.0.8-Debug.jar"
-if "%GAME%"=="" if exist "..\..\..\Game\versions\0.0.8-Debug\openvoxel-0.0.8-Debug.jar" set "GAME=..\..\..\Game\versions\0.0.8-Debug\openvoxel-0.0.8-Debug.jar"
-if "%GAME%"=="" ( echo Game jar not found; set OPENVOXEL_GAME_JAR ^(openvoxel-0.0.8-Debug.jar^). & exit /b 1 )
+if "%GAME%"=="" if exist "..\ModLoader-Server\server\openvoxel-0.0.9-Debug.jar" set "GAME=..\ModLoader-Server\server\openvoxel-0.0.9-Debug.jar"
+if "%GAME%"=="" if exist "..\..\..\Game\versions\0.0.9-Debug\openvoxel-0.0.9-Debug.jar" set "GAME=..\..\..\Game\versions\0.0.9-Debug\openvoxel-0.0.9-Debug.jar"
+if "%GAME%"=="" ( echo Game jar not found; set OPENVOXEL_GAME_JAR ^(openvoxel-0.0.9-Debug.jar^). & exit /b 1 )
 set "ML=%MODLOADER_SERVER_JAR%"
-if "%ML%"=="" for /f "delims=" %%f in ('dir /b /o-d "..\ModLoader-Server\dist\ModLoader-v*-vgame-0.0.8-Debug-server.jar" 2^>nul ^| findstr /v javadoc') do if not defined ML set "ML=..\ModLoader-Server\dist\%%f"
+if "%ML%"=="" for /f "delims=" %%f in ('dir /b /o-d "..\ModLoader-Server\dist\ModLoader-v*-vgame-0.0.9-Debug-server.jar" 2^>nul ^| findstr /v javadoc') do if not defined ML set "ML=..\ModLoader-Server\dist\%%f"
 if "%ML%"=="" ( echo ModLoader server jar not found; build ModLoader-Server or set MODLOADER_SERVER_JAR. & exit /b 1 )
 if exist build rmdir /s /q build
 mkdir build
